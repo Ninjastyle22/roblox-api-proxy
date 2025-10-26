@@ -1,0 +1,17 @@
+{
+  "name": "roblox-api-proxy",
+  "version": "0.0.1",
+  "description": "A simple Roblox API proxy for server lists",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.4.0"
+  },
+  "engines": {
+    "node": "18.x"
+  },
+  "license": "MIT"
+}
